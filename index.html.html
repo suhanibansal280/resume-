@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name   — Resume</title>
+  <style>
+    :root {
+      --bg: #0f1724;
+      --card: #0b1220;
+      --muted: #94a3b8;
+      --accent: #06b6d4;
+      --text: #e6eef8;
+      --max-width: 900px;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #071025 0%, #07182b 100%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    main {
+      max-width: var(--max-width);
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin: 0;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.1em;
+      margin: 8px 0 0;
+    }
+
+    .photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      margin: 20px auto;
+      background: linear-gradient(135deg, var(--accent), #7c3aed);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #062024;
+      font-weight: bold;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skills-table td, .skills-table th {
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 8px;
+      text-align: left;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: var(--muted);
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 15px;
+      }
+      main {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>suhani bansal </h1>
+      <p>"Web Developer | UI/UX Designer | Learner </p>
+      <div class="photo"> photo.jpg </div>
+    </header>
+
+    <section id="summary">
+      <h2>SUMMARY </h2>
+      <p>
+        I Am Student at IIM Banglore and IIM Sambalpur . I want to become a entrepreneur
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <h3> STUDENT </h3>
+        <p><em>september 2024 – Present</em></p>
+        <ul>
+          <li>LEARNIG ABOUT HLML AND CSS IN IIM .</li>
+          <li>WILLING TO WORK WITH SOME COMPANY .</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>BBA IN DBE From IIM Banglore  </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <table class="skills-table">
+        <tr><th>Category</th><th>Technologies</th></tr>
+        <tr><td>Frontend</td><td>HTML, CSS, JavaScript, React</td></tr>
+        <tr><td>Backend</td><td>Node.js, Express</td></tr>
+        <tr><td>Tools</td><td>Git, VS Code, Figma</td></tr>
+      </table>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal website showcasing my projects and resume.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+      </article>
+      <article>
+        <h3>Task Tracker App</h3>
+        <p>Web app to manage daily tasks with local storage support.</p>
+        <p><strong>Technologies:</strong> React, Bootstrap</p>
+      </article>
+    </section>
+
+    <section id="hobbies">
+      <h2>Hobbies & Interests</h2>
+      <ul>
+        <li>Playing badminton</li>
+        <li>Traveling</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:suhanibansal280@gmail.com">suhanibansal280@gmail.com</a></p>
+          </section>
+
+    <footer>
+      <p>© 2025 Your Name — Built with HTML & CSS</p>
+    </footer>
+  </main>
+</body>
+</html>
